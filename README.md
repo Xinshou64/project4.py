@@ -21,9 +21,7 @@ python -m pip install -r requirements.txt
 
 从课程发放的 **Project 4 学生包** 中取出 `openclip.npz`（约 613 MB），放到与 `test.py` 同级的目录。该文件未纳入 Git，包含图像参数、文本参数和分词所需的 BPE 合并规则。Project 1 的权重仅包含图像参数，无法用于本项目。
 
-**3. 准备参考数据并运行检查**
-
-从同一份课程包中复制 `demo_data/reference.npz` 和 `demo_data/restore_sources/reference.npz`，保留相对路径。前者供 `--check` 对照测试使用，后者供 `demo_data/rebuild.py` 恢复数据使用。仅做图文检索时可跳过这一步。
+**3. 运行检查**
 
 ```bash
 python -B test.py --check
@@ -92,7 +90,7 @@ python -B test.py --interactive
 | `preprocess_image.py`、`preprocess_text.py` | 图片缩放与标准化、文本分词与补齐 |
 | `helpers.py` | 归一化、激活函数和注意力计算辅助函数 |
 | `requirements.txt` | Python 依赖版本要求 |
-| [`demo_data/`](demo_data/README.md) | 演示图片、案例和恢复说明，参考向量需从课程包补齐 |
+| [`demo_data/`](demo_data/README.md) | 演示图片、案例、参考向量和恢复说明 |
 | `openclip.npz` | 本地模型权重，需从课程包单独获取 |
 
 演示图片、图注及参考数据来自课程发放包。各条记录的原文链接和图片来源见 [演示数据表](demo_data/data.csv)。根目录下包含 20,000 条记录的原始 `data.csv` 不参与演示检索与检查。

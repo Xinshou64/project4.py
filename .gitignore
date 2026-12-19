@@ -23,7 +23,3 @@ venv/
 .idea/
 .DS_Store
 Thumbs.db
-
-# 从课程包单独获取的参考向量
-/demo_data/reference.npz
-/demo_data/restore_sources/reference.npz
