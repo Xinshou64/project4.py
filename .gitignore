@@ -1,0 +1,29 @@
+# P4 本地权重与完整数据集。保留 demo_data/ 中的 CSV、参考向量和图片。
+/openclip.npz
+/data.csv
+
+# 课程发放包的原始记录与说明备份
+/CHECKS.json
+/SOURCE-MANIFEST.json
+/README.student.md
+
+# test.py --output results 导出的本地结果
+/results/
+
+# Python 缓存和虚拟环境
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 本地配置
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 从课程包单独获取的参考向量
+/demo_data/reference.npz
+/demo_data/restore_sources/reference.npz
